@@ -6,4 +6,4 @@
 4. [Produktdaten](L_Produktdaten)
 5. [Produktleistungen](L_Produktleistungen)
 6. [Qualitätsanforderungen](L_Qualitätsanforderungen)
-7. [Ergänzungen](Ergänzungen)
+7. [Ergänzungen](L_Ergänzungen)
