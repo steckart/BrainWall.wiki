@@ -16,7 +16,7 @@ Funktionale Anforderungen
 5.1. CRUD Create, Retrieve, Update, Delete
 6. Chatten (Wunsch)
 7. Suchen nach Boulderrouten<br>
-7.1. anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum ...
+7.1. anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer
 8. Trainingsplan erstellen
 9. Einloggen
 10. Registrieren
