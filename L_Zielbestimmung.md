@@ -4,4 +4,4 @@ Es soll eine Internetpräsenz geschaffen werden, in der die Teilnehmer die Mögl
 
 Zudem sollen die Teilnehmer anhand von bestimmten Faktoren bewertet werden können. 
 
-Die Plattform wird durch zusätzliche Sonderfunktionen wie z.B. Suche nach Boulderhallen, ein Chat, Workshop, Termine, etc. ergänzt werden.
+Die Plattform wird durch zusätzliche Sonderfunktionen wie z.B. Suche nach Boulderhallen, ein Chat, Workshop, Termine, etc. ergänzt.
