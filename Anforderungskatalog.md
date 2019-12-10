@@ -3,7 +3,8 @@
 ***
 Funktionale Anforderungen
 1. Bewerten von Kletter bzw. Boulder-Routen.<br>
-1.1 Route mittels QR-Code identifizieren
+1.1 Route mittels QR-Code identifizieren <br>
+1.2 Anpassen der Bewertung
 2. Bewerten bzw. Einordnen von Kletterern bzw. Boulderern.<br>
 2.1. Bewerten der Nutzer
 3. Freigeben von Routen
@@ -12,6 +13,13 @@ Funktionale Anforderungen
 4.2 mit Kommentaren
 5. Nutzerprofil<br>
 5.1. CRUD Create, Retrieve, Update, Delete
+6. Chatten (Wunsch)
+7. Suchen nach Boulderrouten
+8. Trainingsplan erstellen
+9. Einloggen
+10. Registrieren
+11. Suche nach Boulderhallen (das machen schon andere)
+
 
 
 
