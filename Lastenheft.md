@@ -1,6 +1,6 @@
 # Lastenheft
 
-1. [Zielbestimmung](Zielbestimmung)
+1. [Zielbestimmung](Ziel)
 2. [Produkteinsatz](Produkteinsatz)
 3. [Produktfunktionen](Produktfunktionen)
 4. [Produktdaten](Produktdaten)
