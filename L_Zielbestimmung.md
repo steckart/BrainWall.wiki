@@ -1,7 +1,7 @@
 # Zielbestimmung
 
-Es soll eine Internetpräsenz geschaffen werden, in der die Teilnehmer die Möglichkeit haben eine fest gelegte Boulderroute zu bewerten, welches sich durch Multimedia (Bilder, Video) zu einem Routenprofil ergänzt. 
+Ziel unseres Unternehmens ist das Bouldern und ihre Community in ein neues digitales Zeitalter zu katapultieren, und einen Meilenstein in der Kommunikation zwischen den Sportlern und ihren persönlichen Routen zu legen.
+ 
+Hierfür wollen wir einen webbasierten Prototypen einer Software realisieren, welcher der Bewertung von fest gelegten Boulderrouten dient. Die Teilnehmer dieser Plattform sollen ebenfalls anhand bestimmter Faktoren bewertet werden können. 
 
-Zudem sollen die Teilnehmer anhand von bestimmten Faktoren bewertet werden können. 
-
-Die Plattform wird durch zusätzliche Sonderfunktionen wie z.B. Suche nach Boulderhallen, ein Chat, Workshop, Termine, etc. ergänzt.
+Die Bedienung erfolgt für alle Benutzer sehr einfach und komfortabel und ist über sämtliche Plattformen zu erreichen. Zusätzliche Features wie z.B. Suche nach Boulderhallen, einen Chat, Workshop, Termine, etc. ist gewünscht. 
