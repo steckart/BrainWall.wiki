@@ -34,7 +34,7 @@ Jedes einzelne Nutzer- und Routenprofil ist _öffentlich_ einsehbar.
 Die persönlichen Daten kann jeder einzelne Nutzer geheim halten oder 
 (innerhalb des Internetdienstes) öffentlich machen.
 
-Zur Motivation erhält jeder Nutzer, durch häufiges bewerten oder einstellen eigener Routen,
+Zur Motivation erhält jeder Nutzer, durch häufiges Bewerten oder Einstellen eigener Routen,
 einen Nutzerstatus, der Auskunft über seine Aktivität und Erfahrungslevel (Zuverlässigkeit der Angaben) gibt.
 
 Zudem gibt es besondere Auszeichnungen/Orden für besonders beliebte Hallen, Routen, Routensetzer und Nutzer
