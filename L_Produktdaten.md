@@ -46,7 +46,7 @@ Es sollen folgende Daten persistent gespeichert werden.
 * Schwierigkeitsgrad (festgelegt durch den Routensetzer)
 * Schwierigkeitsgrad (festgelegt durch die Benutzer)
 
-**/LD210/** _Schwierigkeitsskalen_ 
+**/LD300/** _Schwierigkeitsskalen_ 
 
 * benutzte Skala (einheitlich)
 * verschiedene Skalen zum Umrechnen der persönlich genutzten Skala in die benutzte Skala
