@@ -5,7 +5,7 @@ Es sollen folgende Daten persistent gespeichert werden.
 **/LD100/** _Benutzerdaten_ - alle Informationen zu einem Benutzer, sowie die Sichtbarkeit der einzelnen Eigenschaften. Dazu gehören: 
 
 * Benutzername
-* Passwort (Hash)
+* Passwort
 * E-Mail-Adresse
 * **Persönliche Daten** (optional)
 * Rolle
@@ -42,5 +42,11 @@ Es sollen folgende Daten persistent gespeichert werden.
 * Ort
 * Art
 * Bilder
-* Schwierigkeitsgrad (festgelegt durch den Setzer)
+* Routensetzer
+* Schwierigkeitsgrad (festgelegt durch den Routensetzer)
 * Schwierigkeitsgrad (festgelegt durch die Benutzer)
+
+**/LD210/** _Schwierigkeitsskalen_ 
+
+* benutzte Skala (einheitlich)
+* verschiedene Skalen zum Umrechnen der persönlich genutzten Skala in die benutzte Skala
