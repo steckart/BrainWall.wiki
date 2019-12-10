@@ -4,7 +4,8 @@
 Funktionale Anforderungen
 1. Bewerten von Kletter bzw. Boulder-Routen.<br>
 1.1 Route mittels QR-Code identifizieren <br>
-1.2 Anpassen der Bewertung
+1.2 Anpassen der Bewertung<br>
+1.3 Anzeigen in verschiedenen Skalen
 2. Bewerten bzw. Einordnen von Kletterern bzw. Boulderern.<br>
 2.1. Bewerten der Nutzer
 3. Freigeben von Routen
