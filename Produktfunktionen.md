@@ -50,49 +50,40 @@ Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weite
 /LF0430/ Anzeigen der Bewertung in verschiedenen Skalen <br>
 /LF0440/ Bewerten der Nutzer <br>
 
-12 geplante Routen anzeigen … 
-13  Routen mit bestimmten Kriterien wünschen 
-14  Gruppenfunktionalität 
-15 App-Feedback geben 
-16  Statistik
-16.1. Report über Routen (Benutzungsfrequenz, Beliebtheit...)
+### 3.1.6 Kommunikations Funktionen <br>
+/LF0510/ Benutzer kann E-Mail an Routensetzer schicken<br>
+ 
+### 3.1.7 Suchfunktionen: <br>
+Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen<br>
+/LF0610/ Benutzer suchen anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer<br>
+/LF0620/ Benutzer suchen anhand von "Adresse" (Sektor, Name, Halle ...) <br>
+/LF0630/ Benutzer können Boulderrouten folgen (Updates, ist weg ...)<br>
 
+### 3.1.8 Sonstige Funktionen<br>
+/LF0710/ Benutzer können sich Routen mit bestimmten Kriterien wünschen <br>
+/LF0720/ Benutzer können Feedback geben<br>
+/LF0730/ Benutzer können sich Statistiken anzeigen lassen (Benutzungsfrequenz, Beliebtheit...)<br>
 
+## 3.2 Routensetzer Funktionen<br>
 
-5. Nutzerprofil
-5.1. CRUD Create, Retrieve, Update, Delete 5.2. mit Bild, Affenindex, Klettergrad …, Kommentarhistorie
+### 3.2.1. Einstellungsfunktionen<br>
+Routensetzer können neue Routen einstellen
 
- 
-3.1.6 Kommunikation
-
-Email funktion an die Hallen/schrauber
-3.1.6.1. 
-Routensetzer folgen (Nachricht, wenn neue Route, wo überall Routen...)
-
-
-3.1.7 Suche: 
-Suchen nach Boulderrouten
-7.1. anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer
-7.2. mit "Adresse" (Sektor, Name, Halle ...) 
-7.3. Boulderrouten folgen (Updates, ist weg ...)
-11. Suche nach Boulderhallen (das machen schon andere)
-Routensetzer suchen (nach best. Kriterien)
-
-## 3.2 Schrauberfunktion<br>
-
-3.2.1. Einstellen (Posten, Hochladen) von Routen.<br>
 /LF1010/ mit Bilder, Videos, Multimedia<br>
 /LF1020/ mit Kommentaren<br>
 /LF1030/ Routenprofil<br>
 
 ## 3.3 Besitzerfunktionen<br>
+### 3.3.1 Jobfunktionen <br>
+/LF2010/ Besitzer können Jobangebote reinstellen<br>
 
-3.3.1 Jobs<br>
-3.3.2 Sonderfunktionen: <br>
-/LF2010/ Contest<br>
-/LF2020/ Workshops<br>
-/LF2030/ Termine<br>
-3.3.3 geplante Routen einstellen<br>
+### 3.3.2 Sonderfunktionen: <br>
+/LF2110/ Besitzer können Contest einstellen<br>
+/LF2120/ Besitzer können Workshops einstellen <br>
+/LF2130/ Besitzer können Termine einstellen<br>
+
+### 3.3.3 geplante Routen einstellen<br>
+/LF2230/ Besitzer können geplante Routen einstellen
 
 ## 3.4 Administratorfunktionen<br>
 Der Administrator ist für den geregelten Ablauf des Systems verantwortlich. <br>
@@ -100,19 +91,15 @@ Er kann die Eigenschaften des Systems ändern bzw. konfigurieren.<br>
 Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränkungen ihrer<br>
 Fähigkeiten im System bestrafen. Das Löschen von Benutzern ist jedoch nicht möglich.<br>
 
-.Freigeben von Routen
-
-21. Rolle wechseln (z.B. von Boulderer zu Routensetzer)
-
-
-
-3.2.1 Systemverwaltung
-/LF1010/ Der angemeldete Administrator kann das System konfigurieren.
+### 3.4.1 Systemverwaltung <br>
+/LF1010/ Der angemeldete Administrator kann das System konfigurieren. <br>
 /LF1020/ Der angemeldete Administrator kann Statistiken zur Benutzung des Systems
-anzeigen lassen.
+anzeigen lassen.<br>
+/LF1030/ Der angemeldete Administrator kann Routen nach Prüfung freigeben.<br>
 
-3.2.2 Benutzerverwaltung
+### 3.4.2 Benutzerverwaltung
 /LF1110/ Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer unter
-Angabe einer zeitlichen Begrenzung einschränken.
+Angabe einer zeitlichen Begrenzung einschränken.<br>
 /LF1120/ Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer auch
-wieder manuell restaurieren.
+wieder manuell restaurieren.<br>
+/LF1130/ Der angemeldete Administrator kann die Rollen einzelner Benutzer ändern.<br>
