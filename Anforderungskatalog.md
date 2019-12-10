@@ -40,5 +40,13 @@ Funktionale Anforderungen
 
 ***
 Nichtfunktionale Anforderungen
-
+1. Zuverlässig
+2. 24/7 erreichbar
+3. Fehlertolerant
+4. Intuitiv bedienbar
+5. Leicht wartbar
+6. Erweiterbar
+7. Effizient
+8. Plattform-unabhängig
+9. DSGVO konform
 ***
