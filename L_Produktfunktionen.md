@@ -73,7 +73,7 @@ Routensetzer können neue Routen einstellen <br><br>
 **/LF1040/** Der angemeldete Routensetzer kann Routen freigeben.<br>
 
 ## 3.3 Besitzerfunktionen<br>
-Der Routensetzer ist ein Benutzer wie jeder andere. <br><br>
+Der Besitzer ist ein Benutzer wie jeder andere. <br><br>
 ### 3.3.1 Jobfunktionen <br>
 **/LF2010/** Besitzer können Jobangebote reinstellen<br>
 
