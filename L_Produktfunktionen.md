@@ -1,6 +1,6 @@
 ## 3.1 Benutzerfunktionen<br>
 ### 3.1.1 An und Abmelden<br>
-Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist.<br>
+Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist.<br><br>
 **/LF0010/** Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe<br>
 \- seines gewünschten Benutzernamens,<br>
 \- seines gewünschten Passwortes,<br>
@@ -17,8 +17,8 @@ Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschrän
 seine vollständige Kennung anfordern, die ihm automatisch an seine E-Mail-Adresse vom System gesendet wird.<br>
 
 ### 3.1.2 Persönliche Daten<br>
-Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Hobbys, ein Foto, ein Begrüßungstext, <br>
-eine Homepage usw. Dies sind seine persönlichen Daten, die er frei gestalten kann.<br>
+Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Hobbys, ein Foto, ein Begrüßungstext,
+eine Homepage usw. Dies sind seine persönlichen Daten, die er frei gestalten kann.<br><br>
 **/LF0110/** Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom 
 System anzeigen lassen. <br>
 **/LF0120/** Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen 
@@ -28,7 +28,7 @@ Daten für die anderen Benutzer sichtbar bzw. unsichtbar machen.<br>
 
 ### 3.1.3 Persönliche Konfiguration<br>
 Die Nutzungsumgebung eines Benutzers ist das Layout, das Design, aber auch diverse logische
-Einstellungen, die die individuelle Handhabung des Systems vereinfachen können.<br>
+Einstellungen, die die individuelle Handhabung des Systems vereinfachen können.<br><br>
 **/LF0210/** Der angemeldete Benutzer kann sich jeder Zeit seine persönliche Konfiguration
 seiner Nutzungsumgebung anzeigen lassen.<br>
 **/LF0220/** Der angemeldete Benutzer kann seine persönliche Konfiguration individuell abändern.<br>
@@ -42,7 +42,7 @@ Profils für andere Benutzer sichtbar bzw. unsichtbar machen.<br>
 **/LF0340/** Der angemeldete Benutzer kann jederzeit einen Routensetzer folgen<br>
 
 ### 3.1.5 Bewertungsfunktionen
-Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weiterhin ist es möglich Kletterer bzw. Boulderer zu bewerten bzw. einzuordnen  <br>
+Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weiterhin ist es möglich Kletterer bzw. Boulderer zu bewerten bzw. einzuordnen  <br><br>
 **/LF0410/** Route mittels QR-Code identifizieren <br>
 **/LF0420/** Anpassen der Bewertung <br>
 **/LF0430/** Anzeigen der Bewertung in verschiedenen Skalen <br>
@@ -52,7 +52,7 @@ Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weite
 **/LF0510/** Benutzer kann E-Mail an Routensetzer schicken<br>
  
 ### 3.1.7 Suchfunktionen: <br>
-Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen<br>
+Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen<br><br>
 **/LF0610/** Benutzer suchen anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer<br>
 **/LF0620/** Benutzer suchen anhand von "Adresse" (Sektor, Name, Halle ...) <br>
 **/LF0630/** Benutzer können Boulderrouten folgen (Updates, ist weg ...)<br>
@@ -64,7 +64,7 @@ Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen<br>
 
 ## 3.2 Routensetzer Funktionen<br>
 ### 3.2.1. Einstellungsfunktionen<br>
-Routensetzer können neue Routen einstellen <br>
+Routensetzer können neue Routen einstellen <br><br>
 
 **/LF1010/** mit Bilder, Videos, Multimedia<br>
 **/LF1020/** mit Kommentaren<br>
@@ -83,10 +83,10 @@ Routensetzer können neue Routen einstellen <br>
 **/LF2230/** Besitzer können geplante Routen einstellen
 
 ## 3.4 Administratorfunktionen<br>
-Der Administrator ist für den geregelten Ablauf des Systems verantwortlich. <br>
-Er kann die Eigenschaften des Systems ändern bzw. konfigurieren.<br>
-Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränkungen ihrer<br>
-Fähigkeiten im System bestrafen. Das Löschen von Benutzern ist jedoch nicht möglich.<br>
+Der Administrator ist für den geregelten Ablauf des Systems verantwortlich.
+Er kann die Eigenschaften des Systems ändern bzw. konfigurieren.
+Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränkungen ihrer
+Fähigkeiten im System bestrafen. Das Löschen von Benutzern ist jedoch nicht möglich.<br><br>
 
 ### 3.4.1 Systemverwaltung <br>
 **/LF1010/** Der angemeldete Administrator kann das System konfigurieren. <br>
