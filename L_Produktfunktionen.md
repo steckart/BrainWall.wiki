@@ -83,7 +83,7 @@ Der Besitzer ist ein Benutzer wie jeder andere. <br><br>
 **/LF2130/** Besitzer können Termine einstellen<br>
 
 ### 3.3.3 geplante Routen einstellen<br>
-**/LF2210/** Besitzer können geplante Routen einstellen
+**/LF2210/** Besitzer können geplante Routen einstellen <br>
 **/LF2220/** Besitzer kann Routen löschen.<br>
 
 ## 3.4 Administratorfunktionen<br>
