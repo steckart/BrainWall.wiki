@@ -2,7 +2,8 @@
 
 Es sollen folgende Daten persistent gespeichert werden.
 
-**/LD100/** Benutzerdaten - alle Informationen zu einem Benutzer, sowie die Sichtbarkeit der einzelnen Eigenschaften. Dazu gehören: <br>
+**/LD100/** Benutzerdaten - alle Informationen zu einem Benutzer, sowie die Sichtbarkeit der einzelnen Eigenschaften. Dazu gehören: 
+
 * Benutzername
 * Passwort (Hash)
 * E-Mail-Adresse
@@ -11,7 +12,8 @@ Es sollen folgende Daten persistent gespeichert werden.
 * Registrierungsdatum
 * letzte Anmeldung
 * Bewertung durch andere Nutzer
-* **Persönliches Profil** <br>
+* **Persönliches Profil** 
+* **Persönliche Konfiguration** 
 
 **/LD110/** _Persönliche Daten_ - alle persönlichen Daten (optional) eines Benutzers:
 
@@ -20,7 +22,14 @@ Es sollen folgende Daten persistent gespeichert werden.
 * Nachname
 * Adresse
 * Telefon
+
+**/LD120/** _Persönliches Profil_ - das persönliche Profil eines Benutzers:
+
 * Körpergröße
 * Affenindex
 * Klettergrad
 
+**/LD130/** _Persönliche Konfiguration_ - die persönliche Konfiguration eines Benutzers:
+
+* Darstellungsschema
+* Darstellungsfarben
