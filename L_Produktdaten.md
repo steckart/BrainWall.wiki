@@ -12,7 +12,9 @@ Es sollen folgende Daten persistent gespeichert werden.
 * letzte Anmeldung
 * Bewertung durch andere Nutzer
 * **Persönliches Profil** <br>
+
 **/LD110/** _Persönliche Daten_ - alle persönlichen Daten (optional) eines Benutzers:
+
 * Titel
 * Vorname
 * Nachname
