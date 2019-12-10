@@ -11,7 +11,8 @@ Funktionale Anforderungen
 3. Freigeben von Routen
 4. Einstellen (Posten, Hochladen) von Routen.<br>
 4.1 mit Bilder, Videos, Multimedia<br>
-4.2 mit Kommentaren
+4.2 mit Kommentaren<br>
+4.3 Routenprofil
 5. Nutzerprofil<br>
 5.1. CRUD Create, Retrieve, Update, Delete
 5.2. mit Bild, Affenindex, Klettergrad …, Kommentarhistorie
@@ -29,7 +30,7 @@ Funktionale Anforderungen
 15. App-Feedback geben 
 16. Statistik <br>
 16.1. Report über Routen (Benutzungsfrequenz, Beliebtheit...)
-17 Routensetzer suchen (nach best. Kriterien)
+17. Routensetzer suchen (nach best. Kriterien)
 
 ***
 Nichtfunktionale Anforderungen
