@@ -1,5 +1,3 @@
-# 3 Produktfunktionen <br>
-Was sind die Hauptfunktionen des Produktes aus der Sicht des Auftraggebers?<br>
 ## 3.1 Benutzerfunktionen<br>
 ### 3.1.1 An und Abmelden<br>
 Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist.<br>
