@@ -54,7 +54,7 @@ Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weite
 ### 3.1.7 Suchfunktionen: <br>
 Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen<br>
 **/LF0610/** Benutzer suchen anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer<br>
-**/LF0620/**Benutzer suchen anhand von "Adresse" (Sektor, Name, Halle ...) <br>
+**/LF0620/** Benutzer suchen anhand von "Adresse" (Sektor, Name, Halle ...) <br>
 **/LF0630/** Benutzer können Boulderrouten folgen (Updates, ist weg ...)<br>
 
 ### 3.1.8 Sonstige Funktionen<br>
