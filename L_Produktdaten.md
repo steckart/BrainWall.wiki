@@ -6,8 +6,9 @@ Es sollen folgende Daten persistent gespeichert werden.
 * Benutzername
 * Passwort (Hash)
 * E-Mail-Adresse
-* persönliche Daten (optional)
+* **Persönliche Daten** (optional)
 * Rolle
 * Registrierungsdatum
 * letzte Anmeldung
 * Bewertung durch andere Nutzer
+* **Persönliches Profil**
