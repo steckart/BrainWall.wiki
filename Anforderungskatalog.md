@@ -31,6 +31,9 @@ Funktionale Anforderungen
 16. Statistik <br>
 16.1. Report über Routen (Benutzungsfrequenz, Beliebtheit...)
 17. Routensetzer suchen (nach best. Kriterien)
+18. Routensetzer HallenChef Matching (Jobangebot ala MyHammer)
+19. Sonderfunktionen: Contest, Workshops, Termine, Buddies …
+
 
 ***
 Nichtfunktionale Anforderungen
