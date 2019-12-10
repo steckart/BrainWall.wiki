@@ -16,10 +16,11 @@ Funktionale Anforderungen
 5. Nutzerprofil<br>
 5.1. CRUD Create, Retrieve, Update, Delete
 5.2. mit Bild, Affenindex, Klettergrad …, Kommentarhistorie
-6. Chatten (Wunsch)
+6. Chatten (Wunsch) bzw. Messagefunktion
 7. Suchen nach Boulderrouten<br>
 7.1. anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer<br>
-7.2. mit "Adresse" (Sektor, Name, Halle ...)
+7.2. mit "Adresse" (Sektor, Name, Halle ...) <br>
+7.3. Boulderrouten folgen (Updates, ist weg ...)
 8. Trainingsplan erstellen
 9. Einloggen
 10. Registrieren
@@ -33,6 +34,8 @@ Funktionale Anforderungen
 17. Routensetzer suchen (nach best. Kriterien)
 18. Routensetzer HallenChef Matching (Jobangebot ala MyHammer)
 19. Sonderfunktionen: Contest, Workshops, Termine, Buddies …
+20. Routensetzer folgen (Nachricht, wenn neue Route, wo überall Routen...)
+21. Rolle wechseln (z.B. von Boulderer zu Routensetzer)
 
 
 ***
