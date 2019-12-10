@@ -10,19 +10,22 @@ Funktionale Anforderungen
 2.1. Bewerten der Nutzer
 3. Freigeben von Routen
 4. Einstellen (Posten, Hochladen) von Routen.<br>
-4.1 mit Bilder<br>
+4.1 mit Bilder, Videos, Multimedia<br>
 4.2 mit Kommentaren
 5. Nutzerprofil<br>
 5.1. CRUD Create, Retrieve, Update, Delete
 6. Chatten (Wunsch)
 7. Suchen nach Boulderrouten<br>
-7.1. anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer
+7.1. anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer<br>
+7.2. mit "Adresse" (Sektor, Name, Halle ...)
 8. Trainingsplan erstellen
 9. Einloggen
 10. Registrieren
 11. Suche nach Boulderhallen (das machen schon andere)
 12. geplante Routen anzeigen …
 13. Routen mit bestimmten Kriteriean wünschen 
+14. Gruppenfunktionalität
+15. App-Feedback geben 
 
 ***
 Nichtfunktionale Anforderungen
