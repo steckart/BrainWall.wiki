@@ -63,12 +63,14 @@ Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen<br><br
 **/LF0730/** Benutzer können sich Statistiken anzeigen lassen (Benutzungsfrequenz, Beliebtheit...)<br>
 
 ## 3.2 Routensetzer Funktionen<br>
+Der Routensetzer ist ein Benutzer wie jeder andere. <br><br>
 ### 3.2.1. Einstellungsfunktionen<br>
 Routensetzer können neue Routen einstellen <br><br>
 
 **/LF1010/** mit Bilder, Videos, Multimedia<br>
 **/LF1020/** mit Kommentaren<br>
 **/LF1030/** Routenprofil<br>
+**/LF1040/** Der angemeldete Routensetzer kann Routen freigeben.<br>
 
 ## 3.3 Besitzerfunktionen<br>
 ### 3.3.1 Jobfunktionen <br>
@@ -80,7 +82,8 @@ Routensetzer können neue Routen einstellen <br><br>
 **/LF2130/** Besitzer können Termine einstellen<br>
 
 ### 3.3.3 geplante Routen einstellen<br>
-**/LF2230/** Besitzer können geplante Routen einstellen
+**/LF2210/** Besitzer können geplante Routen einstellen
+**/LF2220/** Besitzer kann Routen löschen.<br>
 
 ## 3.4 Administratorfunktionen<br>
 Der Administrator ist für den geregelten Ablauf des Systems verantwortlich.
@@ -89,14 +92,13 @@ Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränk
 Fähigkeiten im System bestrafen. Das Löschen von Benutzern ist jedoch nicht möglich.<br><br>
 
 ### 3.4.1 Systemverwaltung <br>
-**/LF1010/** Der angemeldete Administrator kann das System konfigurieren. <br>
-**/LF1020/** Der angemeldete Administrator kann Statistiken zur Benutzung des Systems
+**/LF3010/** Der angemeldete Administrator kann das System konfigurieren. <br>
+**/LF3020/** Der angemeldete Administrator kann Statistiken zur Benutzung des Systems
 anzeigen lassen.<br>
-**/LF1030/** Der angemeldete Administrator kann Routen nach Prüfung freigeben.<br>
 
 ### 3.4.2 Benutzerverwaltung
-**/LF1110/** Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer unter
+**/LF3110/** Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer unter
 Angabe einer zeitlichen Begrenzung einschränken.<br>
-**/LF1120/** Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer auch
+**/LF3120/** Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer auch
 wieder manuell restaurieren.<br>
-**/LF1130/** Der angemeldete Administrator kann die Rollen einzelner Benutzer ändern.<br>
+**/LF3130/** Der angemeldete Administrator kann die Rollen einzelner Benutzer ändern.<br>
