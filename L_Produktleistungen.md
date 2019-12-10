@@ -18,4 +18,4 @@ Sobald eine Eingabe erfolgreich durchgeführt wird bzw. etwas an bestehenden Dat
 
 (**/LL400/** _Datenumfang_: Der Umfang der Daten wird anfänglich auf die in den vorherigen Kapiteln genannten Daten zunächst beschränkt, um das Nutzungserlebnis und die Ladezeit im optimalen Maß zu halten. -> Pflichtenheft)
 
-**/LL500/** _Ladezeit_: Jeder Seitenaufbau und das Ausführen von Funktionalitäten, betragen maximal 3 Sekunden.
+**/LL500/** _Ladezeit_: Jeder Seitenaufbau und das Ausführen von Funktionalitäten, beträgt maximal 3 Sekunden.
