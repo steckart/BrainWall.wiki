@@ -17,7 +17,7 @@ Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschrän
 seine vollständige Kennung anfordern, die ihm automatisch an seine E-Mail-Adresse vom System gesendet wird.<br>
 
 ### 3.1.2 Persönliche Daten<br>
-Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Hobbys, ein Foto, ein Begrüßungstext,
+Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Affenindex ein Foto, ein Begrüßungstext,
 eine Homepage usw. Dies sind seine persönlichen Daten, die er frei gestalten kann.<br><br>
 **/LF0110/** Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom 
 System anzeigen lassen. <br>
