@@ -14,6 +14,7 @@ Funktionale Anforderungen
 4.2 mit Kommentaren
 5. Nutzerprofil<br>
 5.1. CRUD Create, Retrieve, Update, Delete
+5.2. mit Bild, Affenindex, Klettergrad …, Kommentarhistorie
 6. Chatten (Wunsch)
 7. Suchen nach Boulderrouten<br>
 7.1. anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer<br>
@@ -26,6 +27,9 @@ Funktionale Anforderungen
 13. Routen mit bestimmten Kriteriean wünschen 
 14. Gruppenfunktionalität
 15. App-Feedback geben 
+16. Statistik <br>
+16.1. Report über Routen (Benutzungsfrequenz, Beliebtheit...)
+17 Routensetzer suchen (nach best. Kriterien)
 
 ***
 Nichtfunktionale Anforderungen
