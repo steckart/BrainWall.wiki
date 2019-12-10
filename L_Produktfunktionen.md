@@ -49,7 +49,7 @@ Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weite
 **/LF0440/** Bewerten der Nutzer <br>
 
 ### 3.1.6 Kommunikations Funktionen <br>
-**/LF0510/** Benutzer kann E-Mail an Routensetzer schicken<br>
+**/LF0510/** Benutzer können Nachrichten an Routensetzer schicken<br>
  
 ### 3.1.7 Suchfunktionen: <br>
 Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen<br><br>
