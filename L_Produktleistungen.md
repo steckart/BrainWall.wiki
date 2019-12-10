@@ -12,5 +12,4 @@ eine Korrektur der Eingabedaten vorzunehmen, ohne Eingaben wiederholt eingeben
 zu müssen.
 
 **/LL220/** _Rückmeldung:_
-Sobald eine Eingabe erfolgreich durchgeführt wird bzw. etwas an bestehenden Daten verändert wird,
-muss für den Benutzer eine Rückmeldung über die erfolgreiche Durchführung der Aktion sichtbar sein.
+Sobald eine Eingabe erfolgreich durchgeführt wird bzw. etwas an bestehenden Daten verändert wurde, muss für den Benutzer eine Rückmeldung über die erfolgreiche Durchführung der Aktion sichtbar sein.
