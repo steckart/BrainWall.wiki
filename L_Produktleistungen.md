@@ -16,4 +16,4 @@ Sobald eine Eingabe erfolgreich durchgeführt wird bzw. etwas an bestehenden Dat
 
 **/LL300/** _Schwierigkeitsskalen_: Um den Datenumfang zu begrenzen werden nur 3 Schwierigkeitskalen angeboten. Die UIAA-Skala, die FontainBleu-Skala und eine 5-Sterne-Skala.
 
-**/LL400/** _Datenumfang_: Der Umfang der Daten wird anfänglich auf die in den vorherigen Kapiteln genannten Daten beschränkt, um das Nutzungserlebnis und die Ladezeit im optimalen Maß zu halten.
+(**/LL400/** _Datenumfang_: Der Umfang der Daten wird anfänglich auf die in den vorherigen Kapiteln genannten Daten zunächst beschränkt, um das Nutzungserlebnis und die Ladezeit im optimalen Maß zu halten. -> Pflichtenheft)
