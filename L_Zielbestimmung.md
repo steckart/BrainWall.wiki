@@ -1,6 +1,6 @@
 # Zielbestimmung
 
-Es soll eine Internetpräsenz geschaffen werden, in der die Teilnehmer die Möglichkeit haben eine fest gelegte Boulderroute zu bewerten welches sich durch Multimedia (Bilder, Video) zu einem Routenprofil ergänzt. 
+Es soll eine Internetpräsenz geschaffen werden, in der die Teilnehmer die Möglichkeit haben eine fest gelegte Boulderroute zu bewerten, welches sich durch Multimedia (Bilder, Video) zu einem Routenprofil ergänzt. 
 
 Zudem sollen die Teilnehmer anhand von bestimmten Faktoren bewertet werden können. 
 
