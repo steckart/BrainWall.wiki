@@ -5,7 +5,7 @@ In diesem System kann sich die bereits bestehende Boulder- und Klettergemeinscha
 die Freude daran hat zusammen zu bouldern, Routen zu setzen, zu analysieren und zu bewerten.
 
 Der Internetdienst ist hauptsächlich für Hallenbetreiber, Routensetzer und Boulderer ausgelegt,
-welche ein Portal brauchen um ihre Erfahrungen auszutauschen und Bewertungen (Feedback), zur stetigen Qualitätsverbesserung, abzugeben.
+welchen ein Portal geboten wird, um ihre Erfahrungen auszutauschen und Bewertungen (Feedback), zur stetigen Qualitätsverbesserung, abzugeben.
 
 Außerdem bietet es für Hallenbetreiber und Routensetzer die Möglichkeit sich zu finden, um ein gegenseitiges Dienstverhältnis einzugehen bzw. ihre Dienste gegenseitig anbieten zu können.
 
