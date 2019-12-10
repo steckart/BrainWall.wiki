@@ -15,14 +15,14 @@ Funktionale Anforderungen
 5. Nutzerprofil<br>
 5.1. CRUD Create, Retrieve, Update, Delete
 6. Chatten (Wunsch)
-7. Suchen nach Boulderrouten
+7. Suchen nach Boulderrouten<br>
+7.1. anhand von Kriterien wie z.B. Schwierigkeit ...
 8. Trainingsplan erstellen
 9. Einloggen
 10. Registrieren
 11. Suche nach Boulderhallen (das machen schon andere)
-
-
-
+12. geplante Routen anzeigen …
+13. Routen mit bestimmten Kriteriean wünschen 
 
 ***
 Nichtfunktionale Anforderungen
