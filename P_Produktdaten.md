@@ -33,9 +33,6 @@ o	…
 o	Trainingsinhalt / Kraftform / Technik<br>
 o	Was<br>
 o	Wo<br>
-
-
-:+1: :sparkles: :camel: :tada: :rocket: :metal: :octocat: 
 o	Woche<br>
 o	Tag<br>
 
@@ -60,3 +57,6 @@ o	Tag<br>
 /D300/ Schwierigkeitsskalen - verschiedene Skalen zum Umrechnen der persönlich genutzten Skala in die benutzte Skala
 -	SkalaID(eindeutig)
 -	Skalaname
+
+
+:+1: :sparkles: :camel: :tada: :rocket: :metal: :octocat: 
