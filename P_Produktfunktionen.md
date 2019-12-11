@@ -10,7 +10,7 @@ Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 - seiner eigenen E-Mail-Adresse und
 - seiner persönlichen Daten (optional).
 Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschränkung zur kostenlosen Verfügung bereit.
-Diesen kostenlosen Benutzer Account kann man nicht kündigen.<br>
+Diesen kostenlosen Benutzer Account kann der Benutzer jederzeit Kündigen.<br>
 
 /F0020/<br>
 Ein Benutzer kann sich am System anmelden unter Angabe
