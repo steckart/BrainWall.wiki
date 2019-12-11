@@ -4,6 +4,8 @@ des Systems gezeigt. Fehlereingaben haben in der Regel einen Rücksprung auf die
 mit einer akkumulierten Fehlermeldung zur Folge.<br>
 
 ### 7.1.1 Startseite (vor dem Login)
+![startseite(vLogin)](https://user-images.githubusercontent.com/58688025/70605840-87f5de00-1bfb-11ea-832d-7b75f6fe9614.png)
+
 
 
 
