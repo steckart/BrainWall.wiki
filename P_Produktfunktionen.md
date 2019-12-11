@@ -3,7 +3,7 @@
 **4.1 Benutzerfunktionen**
 Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist!
 
-/PF0010/ 
+/PF0010/ <br>
 Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 - seines gewünschten Benutzernamens,
 - seines gewünschten Passwortes,
