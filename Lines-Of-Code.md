@@ -1,4 +1,4 @@
-| Funktionsname | Bechthold | Eckes | Forster | Kempkes | Lehmann | Ranzenberger | Schröder |
+| Funktionsname | Bechtold | Eckes | Forster | Kempkes | Lehmann | Ranzenberger | Schröder |
 |---------------|-----------|-------|---------|---------|---------|--------------|----------|
 | /F0010/       |           |       |         |         |         |              |          |
 | /F0020/       |           |       |         |         |         |              |          |
