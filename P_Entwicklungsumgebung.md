@@ -1,0 +1,20 @@
+# Entwicklungsumgebung
+
+_Welche Software, Hardware und Orgware wird zur Entwicklung benötigt?_
+
+Es wird darauf geachtet, dass alle Entwicklungstools kostenlos (Freeware) sind.
+
+1. Software
+- Plattform
+PHP 7.4.0
+XAMPP 7.3.5
+Windows 10
+
+-Tools
+PHPMyAdmin 4.9.2
+
+- Browser
+Mozilla Firefox 71.0
+
+2. Hardware
+Ausbiludungsrechner
