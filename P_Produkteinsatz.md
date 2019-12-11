@@ -17,9 +17,9 @@ Die Administratoren haben die Aufgabe das System zu verwalten und stetig zu verb
 Falls nötig, ist der Administrator zur Schlichtung zwischen Benutzern verantwortlich.
 
 Dieses System soll sich bezüglich der Betriebsbedingungen nicht wesentlich von anderen
-Internetdiensten bzw. -anwendungen unterscheiden.
-_ Betriebsdauer: täglich, 24 Stunden
-_ Die Sicherung der Datenbank wird über ein Cronjob gewährleistet
+Internetdiensten bzw. -anwendungen unterscheiden.<br>
+_ Betriebsdauer: täglich, 24 Stunden<br>
+_ Die Sicherung der Datenbank wird über ein Cronjob gewährleistet<br>
 _Wartungsfrei   
 
 
