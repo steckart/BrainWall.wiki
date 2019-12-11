@@ -24,6 +24,8 @@ so kann er unter Angabe
 - seiner E-Mail-Adresse seine vollständige Kennung anfordern,<br>
   die ihm automatisch an seine E-Mail-Adresse vom System gesendet wird.
 
+**/F0050/**<br> Ein Benutzer kann jederzeit sein Passwort ändern<br> 
+
 **4.1.2 Persönliche Daten**<br>
 Ein Benutzer verfügt über Informationen, wie seine Adresse,<br> 
 seinen Affenindex, ein Foto, ein Begrüßungstext, eine Homepage usw. <br>
