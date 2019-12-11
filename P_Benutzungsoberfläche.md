@@ -7,6 +7,9 @@ mit einer akkumulierten Fehlermeldung zur Folge.<br>
 ![startseite(vLogin)](https://user-images.githubusercontent.com/58688025/70605840-87f5de00-1bfb-11ea-832d-7b75f6fe9614.png)
 
 ### 7.1.2 Startseite (nach dem Login)
+<p>Unabhängig von der persönlichen Konfiguration der Hauptseite liegt folgende Dialogstruktur
+vor.</p>
+
 ![startseite(nLogin)](https://user-images.githubusercontent.com/58688025/70605881-9e9c3500-1bfb-11ea-90e6-0b090020b012.png)
 
 
