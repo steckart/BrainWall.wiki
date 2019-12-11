@@ -1,6 +1,6 @@
 # Qualitätszielbestimmungen
 
-_Auf welche Qualitätsanforderungen (Zuverlässigkeit, Robustheit, Benutzungsfreundlichkeit, Effizienz, ...) wird besonderen Wert gelegt?_
+_Auf welche Qualitätsanforderungen (Styleguide, Dokumentation, Erweiterarkeit, ...) wird besonderen Wert gelegt?_
 
 <table>
 <tr>
