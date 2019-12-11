@@ -34,14 +34,18 @@ Unser Prototyp stellt eine neuartige Möglichkeit dar, den Boulderer und seine f
 <li>Kann anhand von Portfolio das System durchsuchen, Suchergebnisse können dem Portfolio hinzugefügt werden.</li>
 <li>Kann jeden Eintrag im Portfolio kommentieren und bewerten.</li>
 <li>Kann sich mit anderen Nutzern durch Nachrichtenfunktion austauschen.</li>
+</ul>
 
 ## Der Admin-Account (besonderen Status -> Administrator)
+<ul>
 <li>Administrator konfiguriert die Betriebsparameter des Systems.</li>
 <li>Administrator ist für die Pflege und Sicherung der Datenbank zuständig.</li>
 <li>Ist zuständig für korrekte Kommunikation (anstößige Inhalte) zwischen Benutzer.</li>
 <li>Hat Funktion zum Löschen und bearbeiten der Portfolios einzelner Benutzer.</li>
+</ul>
 
 ## Der Hallenbetreiber-Account (besonderen Status -> Hallenbetreiber)
+<ul>
 <li>Hallenbetreiber kann sich am System registrieren</li>
 <li>kann sich mit seinem Account anmelden </li>
 <li>kann seine Kennung durch E-Mail-Funktion anfordern.</li>
