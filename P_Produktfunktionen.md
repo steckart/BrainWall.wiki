@@ -64,13 +64,17 @@ Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weite
 Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen
 
 /F0610/ <br>Benutzer suchen anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer
+
 /F0620/ <br>Benutzer suchen anhand von "Adresse" (Sektor, Name, Halle ...)<br>
+
 /F0630/ <br>Benutzer können Boulderrouten folgen (Updates, ist weg ...)<br>
 
 **4.1.7 Sonstige Funktionen**<br>
 
 /F0710/ <br>Benutzer können sich Routen mit bestimmten Kriterien wünschen
+
 /F0720/ <br>Benutzer können Feedback geben
+
 /F0730/ <br>Benutzer können sich Statistiken anzeigen lassen (Benutzungsfrequenz, Beliebtheit...)
 
 **4.2 Routensetzer Funktionen**<br>
@@ -80,8 +84,11 @@ Der Routensetzer ist ein Benutzer wie jeder andere.
 Routensetzer können neue Routen einstellen
 
 /F1010/ <br>mit Bilder, Videos, Multimedia
+
 /F1020/ <br>mit Kommentaren
+
 /F1030/ <br>Routenprofil
+
 /F1040/ <br>Der angemeldete Routensetzer kann Routen freigeben.
 
 **4.3 Besitzerfunktionen**<br>
@@ -93,12 +100,15 @@ Der Besitzer ist ein Benutzer wie jeder andere.
 **4.3.2 Sonderfunktionen:**<br>
 
 /F2110/ <br>Besitzer können Contest einstellen
+
 /F2120/ <br>Besitzer können Workshops einstellen
+
 /F2130/ <br>Besitzer können Termine einstellen
 
 **4.3.3 geplante Routen einstellen**<br>
 
 /F2210/ <br>Besitzer können geplante Routen einstellen
+
 /F2220/ <br>Besitzer kann Routen löschen.
 
 **4.4 Administratorfunktionen**<br>
@@ -108,18 +118,22 @@ Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränk
 **4.4.1 Systemverwaltung**<br>
 
 /F3010/ <br>Der angemeldete Administrator kann das System konfigurieren.
+
 /F3020/ <br>Der angemeldete Administrator kann Statistiken zur Benutzung des Systems anzeigen lassen.
  
 **4.4.2 Benutzerverwaltung**<br>
 
 /F3110/ <br>Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer unter Angabe einer zeitlichen Begrenzung einschränken.
+
 /F3120/ <br>Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer auch wieder manuell restaurieren.
+
 /F3130/ <br>Der angemeldete Administrator kann die Rollen einzelner Benutzer ändern.
  
 **4.1.3 Persönliche Konfiguration**<br>
 Die Nutzungsumgebung eines Benutzers ist das Layout, das Design, aber auch diverse logische Einstellungen, die die individuelle Handhabung des Systems vereinfachen können.
 
 /F0210/ <br>Der angemeldete Benutzer kann sich jeder Zeit seine persönliche Konfiguration seiner Nutzungsumgebung anzeigen lassen.
+
 /F0220/ <br>Der angemeldete Benutzer kann seine persönliche Konfiguration individuell abändern.
 
 **4.1.3 Zusätzliche Information über die Benutzererkennung**<br>
