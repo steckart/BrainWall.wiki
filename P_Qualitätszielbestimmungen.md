@@ -12,7 +12,7 @@ _Auf welche Qualitätsanforderungen (Zuverlässigkeit, Robustheit, Benutzungsfre
 </tr>
 <tr>
 <td>Robustheit</td>
-<td style="text-align:center">X</td>
+<td>X</td>
 <td></td>
 <td></td>
 <td></td>
