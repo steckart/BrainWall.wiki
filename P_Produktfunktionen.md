@@ -98,13 +98,13 @@ Der Besitzer ist ein Benutzer wie jeder andere.
 **4.3.1 Jobfunktionen**<br>
 /F2010/<br> Besitzer können Jobangebote reinstellen
 
-**4.3.2 Sonderfunktionen:**<br>
+_**4.3.2 Sonderfunktionen:** //Wunschfunktionen<br>_
 
-/F2110/ <br>Besitzer können Contest einstellen
+_/F2110/ <br>Besitzer können Contest einstellen_
 
-/F2120/ <br>Besitzer können Workshops einstellen
+_/F2120/ <br>Besitzer können Workshops einstellen_
 
-/F2130/ <br>Besitzer können Termine einstellen
+_/F2130/ <br>Besitzer können Termine einstellen_
 
 **4.3.3 geplante Routen einstellen**<br>
 
