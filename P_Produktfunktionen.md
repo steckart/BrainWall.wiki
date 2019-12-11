@@ -3,7 +3,7 @@
 **4.1 Benutzerfunktionen**
 Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist!
 
-/F0010/ <br>
+/F0010/ 
 Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 - seines gewünschten Benutzernamens,
 - seines gewünschten Passwortes,
@@ -12,7 +12,7 @@ Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschränkung zur kostenlosen Verfügung bereit.
 Diesen kostenlosen Benutzer Account kann man nicht kündigen.<br>
 
-/F0020/<br>
+/F0020/
 Ein Benutzer kann sich am System anmelden unter Angabe
 - seines Benutzernamens und
 - seines Passwortes.<br>
