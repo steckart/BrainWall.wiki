@@ -7,3 +7,5 @@ Welcome to the BrainWall wiki!<br>
 ***
 [Lastenheft](Lastenheft)
 ***
+[Pflichtenheft](Pflichtenheft)
+***
