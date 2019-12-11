@@ -11,12 +11,12 @@ Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 - seiner persönlichen Daten (optional).
 Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschränkung zur kostenlosen Verfügung bereit.
 Diesen kostenlosen Benutzer Account kann man nicht kündigen.<br>
-/PF0020/
+/PF0020/<br>
 Ein Benutzer kann sich am System anmelden unter Angabe
 - seines Benutzernamens und
-- seines Passwortes.
-/PF0030/ Der angemeldete Benutzer kann sich jederzeit vom System abmelden.<br>
-/PF0040/ Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte, so kann er unter Angabe
+- seines Passwortes.<br>
+/PF0030/<br> Der angemeldete Benutzer kann sich jederzeit vom System abmelden.<br>
+/PF0040/<br> Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte, so kann er unter Angabe
 - seines Benutzernamens oder
 - seiner E-Mail-Adresse seine vollständige Kennung anfordern,
   die ihm automatisch an seine E-Mail-Adresse vom System gesendet wird.
