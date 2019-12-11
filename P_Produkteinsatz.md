@@ -20,6 +20,6 @@ Dieses System soll sich bezüglich der Betriebsbedingungen nicht wesentlich von 
 Internetdiensten bzw. -anwendungen unterscheiden.<br>
 _ Betriebsdauer: täglich, 24 Stunden<br>
 _ Die Sicherung der Datenbank wird über ein Cronjob gewährleistet<br>
-_Wartungsfrei   
+_ bedingt Wartungsfrei   
 
 
