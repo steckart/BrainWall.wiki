@@ -59,4 +59,14 @@ o	Tag<br>
 -	Skalaname
 
 
-:+1: :sparkles: :camel: :tada: :rocket: :metal: :octocat: 
+
+:feelsgood:
+:finnadie:
+:goberserk:
+:godmode:
+:hurtrealbad:
+:rage1:
+:rage2:
+:rage3:
+:rage4:
+:suspect:
