@@ -30,11 +30,11 @@ o	…
 -	Affenindex
 -	Klettergrad
 -	Trainingsplan
-o	Trainingsinhalt / Kraftform / Technik
-o	Was
-o	Wo
-o	Woche
-o	Tag
+o	Trainingsinhalt / Kraftform / Technik<br>
+o	Was<br>
+o	Wo<br>
+o	Woche<br>
+o	Tag<br>
 
 /D130/ Persönliche Konfiguration - die persönliche Konfiguration eines Benutzers:
 -	Darstellungsschema
