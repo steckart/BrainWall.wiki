@@ -10,7 +10,7 @@ Jeder Punkt /D???/ stellt im Prinzip einen Datensatz dar.
 -	E-Mail-Adresse (eindutig, gültig)
 -	Registrierungsdatum (Datum)
 -	letzte Anmeldung (Datum)
--	Bewertung durch andere Nutzer
+-	Bewertung durch andere Nutzer <br>
 o	…
 -	Rolle (Administrator, Besitzer, Routensetzer, Boulderer)
 
