@@ -9,15 +9,23 @@ Es wird darauf geachtet, dass alle Entwicklungstools kostenlos (Freeware) sind.
 - XAMPP 7.3.5 (Portable)
 - Windows 10
 
+***
+
 2. Software-Tools
 - PHPMyAdmin 4.9.2
 - Notepad++ (Portable)
 
+***
+
 3. Browser
 - Mozilla Firefox 71.0
 
+***
+
 4. Orgware
 - Github
+
+***
 
 5. Hardware
 - Ausbildungsrechner
