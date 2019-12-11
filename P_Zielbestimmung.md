@@ -41,7 +41,7 @@ Unser Prototyp stellt eine neuartige Möglichkeit dar, den Boulderer und seine f
 
 ## Der Boulderer-Account (Status -> Boulderer)
 <ul>
-kann sich am System registrieren.</li>
+<li>kann sich am System registrieren.</li>
 <ul>
 <li>User-Name</li>
 <li>Vorname </li>
