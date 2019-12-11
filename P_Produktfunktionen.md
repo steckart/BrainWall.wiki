@@ -74,7 +74,7 @@ Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen
 
 /F0720/ <br>Benutzer können Feedback geben
 
-/F0730/ <br>Benutzer können sich Statistiken anzeigen lassen (Benutzungsfrequenz, Beliebtheit...)
+(_/F0730/ <br>Benutzer können sich Statistiken anzeigen lassen (Benutzungsfrequenz, Beliebtheit...)_) //Wunschfunktion
 
 **4.2 Routensetzer Funktionen**<br>
 Der Routensetzer ist ein Benutzer wie jeder andere.
