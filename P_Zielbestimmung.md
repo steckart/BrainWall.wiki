@@ -18,7 +18,7 @@ Unser Prototyp stellt eine neuartige Möglichkeit dar, den Boulderer und seine f
 <li>Kann anhand von Portfolio das System durchsuchen, Suchergebnisse können dem Portfolio hinzugefügt werden.</li>
 <li>Kann jeden Eintrag im Portfolio kommentieren und bewerten</li>
 <li>Kann durch Nachrichtenfunktion mit anderen Nutzern sich austauschen.</li>
-
+</ul>
 ## Der Boulderer-Account (Status -> Boulderer)
 <ul>
 <li>kann sich am System registrieren.</li>
