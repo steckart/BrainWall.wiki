@@ -31,7 +31,7 @@ Dies sind seine persönlichen Daten, die er frei gestalten kann.<br>
 
 /F0110/ <br>Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System <br>anzeigen lassen.
 
-/F0120/ <br> Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen Daten aktualisieren bzw. abändern.
+/F0120/ <br> Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen Daten aktualisieren bzw. abändern.
 
 /F0130/ <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seiner persönlichen Daten für die anderen Benutzer sichtbar bzw. unsichtbar machen.
 
