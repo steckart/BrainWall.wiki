@@ -1,7 +1,6 @@
 **4 Produktfunktionen**
 
 **4.1 Benutzerfunktionen**
-Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist!
 
 /F0010/<br> 
 Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
