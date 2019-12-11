@@ -49,7 +49,7 @@ _/F0330/ <br>Der angemeldete Benutzer kann sich jederzeit einen persönlichen Tr
 **4.1.4 Bewertungsfunktionen**<br>
 Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weiterhin ist es möglich Kletterer bzw. Boulderer zu bewerten bzw. einzuordnen.
 
-**/F0410/**<br> Route mittels QR-Code identifizieren (Smartphone) bzw. Kennungscode (Browser) <br> 
+**/F0410/**<br> Route mittels QR-Code identifizieren <br> //Funktion ausschließlich für Smartphones bestimmt
 
 **/F0420/**<br> Anpassen der Bewertung<br>
 
