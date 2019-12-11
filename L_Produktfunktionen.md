@@ -1,6 +1,5 @@
 ## 3.1 Benutzerfunktionen<br>
 ### 3.1.1 An und Abmelden<br>
-Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist.<br><br>
 **/LF0010/** Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe<br>
 \- seines gewünschten Benutzernamens,<br>
 \- seines gewünschten Passwortes,<br>
