@@ -12,8 +12,8 @@ _Auf welche Qualitätsanforderungen (Styleguide, Dokumentation, Erweiterarkeit, 
 </tr>
 <tr>
 <td>Einheitlicher Styleguide</td>
-<td>X</td>
 <td></td>
+<td>X</td>
 <td></td>
 <td></td>
 <tr>
@@ -40,23 +40,29 @@ _Auf welche Qualitätsanforderungen (Styleguide, Dokumentation, Erweiterarkeit, 
 <tr>
 <tr>
 <td>Modularer Aufbau</td>
-<td></td>
 <td>X</td>
+<td></td>
 <td></td>
 <td></td>
 <tr>
 <tr>
 <td>Funktionalität</td>
-<td></td>
-<td></td>
 <td>X</td>
+<td></td>
+<td></td>
 <td></td>
 <tr>
 <tr>
 <td>Kompatibilität</td>
 <td></td>
-<td></td>
 <td>X</td>
+<td></td>
+<td></td>
+<tr>
+<td>DSGVO</td>
+<td>X</td>
+<td></td>
+<td></td>
 <td></td>
 <tr>
 </table>                                            
