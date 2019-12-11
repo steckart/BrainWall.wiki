@@ -1,4 +1,4 @@
-5. Produktdaten
+# 5. Produktdaten
 Was speichert das Produkt (langfristig) aus Benutzersicht?
 Jeder Punkt /D???/ stellt im Prinzip einen Datensatz dar.
 
