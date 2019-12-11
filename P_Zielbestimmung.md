@@ -1,5 +1,6 @@
-1.	Zielbestimmung 
+# 1.	Zielbestimmung 
 
+BrainWall stellt eine neuartige Möglichkeit dar, den Boulderer und seine favorisierten Routen zu bewerten. Somit wird eine digitale Kommunikationsplattform für die einzelnen Sportler, den Routenbauer sowie der Hallenbetreiber bereitgestellt.
 
 # 1.1 Musskriterien
 
