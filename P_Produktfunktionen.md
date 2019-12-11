@@ -14,22 +14,22 @@ Diesen kostenlosen Benutzer Account kann der Benutzer jederzeit Kündigen.<br>
 
 /F0020/<br>
 Ein Benutzer kann sich am System anmelden unter Angabe
-- seines Benutzernamens und
+- seines Benutzernamens und<br>
 - seines Passwortes.<br>
 
 /F0030/<br> Der angemeldete Benutzer kann sich jederzeit vom System abmelden.<br>
 
-/F0040/<br> Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte, so kann er unter Angabe
-- seines Benutzernamens oder
-- seiner E-Mail-Adresse seine vollständige Kennung anfordern,
+/F0040/<br> Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte, so kann er unter Angabe<br>
+- seines Benutzernamens oder<br>
+- seiner E-Mail-Adresse seine vollständige Kennung anfordern,<br>
   die ihm automatisch an seine E-Mail-Adresse vom System gesendet wird.
 
 **4.1.2 Persönliche Daten**<br>
-Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Affenindex ein Foto, 
-ein Begrüßungstext, eine Homepage usw. 
-Dies sind seine persönlichen Daten, die er frei gestalten kann.
+Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Affenindex ein Foto, <br>
+ein Begrüßungstext, eine Homepage usw. <br>
+Dies sind seine persönlichen Daten, die er frei gestalten kann.<br>
 
-/F0110/ <br>Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System anzeigen lassen.
+/F0110/ <br>Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System <br>anzeigen lassen.
 
 /F0120/ <br> Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen Daten aktualisieren bzw. abändern.
 
