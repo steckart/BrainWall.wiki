@@ -2,7 +2,7 @@
 
 **4.1 Benutzerfunktionen**
 
-/F0010/<br> 
+**/F0010/**<br> 
 Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 - seines gewünschten Benutzernamens,
 - seines gewünschten Passwortes,
@@ -11,14 +11,14 @@ Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschränkung zur kostenlosen Verfügung bereit.
 Diesen kostenlosen Benutzer Account kann der Benutzer jederzeit Kündigen.<br>
 
-/F0020/<br>
+**/F0020/**<br>
 Ein Benutzer kann sich am System anmelden unter Angabe
 - seines Benutzernamens und<br>
 - seines Passwortes.<br>
 
-/F0030/<br> Der angemeldete Benutzer kann sich jederzeit vom System abmelden.<br>
+**/F0030/**<br> Der angemeldete Benutzer kann sich jederzeit vom System abmelden.<br>
 
-/F0040/<br> Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte,<br> 
+**/F0040/**<br> Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte,<br> 
 so kann er unter Angabe
 - seines Benutzernamens oder<br>
 - seiner E-Mail-Adresse seine vollständige Kennung anfordern,<br>
@@ -29,54 +29,52 @@ Ein Benutzer verfügt über Informationen, wie seine Adresse,<br>
 seinen Affenindex, ein Foto, ein Begrüßungstext, eine Homepage usw. <br>
 Dies sind seine persönlichen Daten, die er frei gestalten kann.<br>
 
-/F0110/ <br>Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System anzeigen lassen.
+**/F0110/** <br>Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System anzeigen lassen.
 
-/F0120/ <br> Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen Daten aktualisieren bzw. abändern.
+**/F0120/** <br> Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen Daten aktualisieren bzw. abändern.
 
-/F0130/ <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seiner persönlichen Daten für die anderen Benutzer sichtbar bzw. unsichtbar machen.
+**/F0130/** <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seiner persönlichen Daten für die anderen Benutzer sichtbar bzw. unsichtbar machen.
 
 **4.1.3 Persönliches Profil**<br>
 
-/F0310/ <br>Der angemeldete Benutzer kann sich jederzeit sein persönliches Profil vom System anzeigen lassen.
+**/F0310/** <br>Der angemeldete Benutzer kann sich jederzeit sein persönliches Profil vom System anzeigen lassen.
 
-/F0320/ <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seines persönlichen Profils für andere Benutzer sichtbar bzw. unsichtbar machen.
+**/F0320/** <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seines persönlichen Profils für andere Benutzer sichtbar bzw. unsichtbar machen.
 
 _/F0330/ <br>Der angemeldete Benutzer kann sich jederzeit einen persönlichen Trainingsplan erstellen_
 //Wunschfunktion
 
-/F0340/ <br>Der angemeldete Benutzer kann jederzeit einen Routensetzer folgen
+**/F0340/** <br>Der angemeldete Benutzer kann jederzeit einen Routensetzer folgen
 
 **4.1.4 Bewertungsfunktionen**<br>
 Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weiterhin ist es möglich Kletterer bzw. Boulderer zu bewerten bzw. einzuordnen.
 
-/F0410/<br> Route mittels QR-Code identifizieren<br>
+**/F0410/**<br> Route mittels QR-Code identifizieren<br>
 
-/F0420/<br> Anpassen der Bewertung<br>
+**/F0420/**<br> Anpassen der Bewertung<br>
 
-/F0430/ <br>Anzeigen der Bewertung in verschiedenen Skalen<br>
+**/F0430/** <br>Anzeigen der Bewertung in verschiedenen Skalen<br>
 
-/F0440/ <br>Bewerten der Nutzer<br>
+**/F0440/** <br>Bewerten der Nutzer<br>
 
 **4.1.5 Kommunikations Funktionen**<br>
 
-/F0510/ <br>Benutzer können Nachrichten an Routensetzer schicken
+**/F0510/** <br>Benutzer können Nachrichten an Routensetzer schicken
 
 **4.1.6 Suchfunktionen:**<br>
 Die Benutzer können Boulderrouten, Boulderhallen und Routensetzer suchen
 
-/F0610/ <br>Benutzer suchen anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer
+**/F0610/** <br>Benutzer suchen anhand von Kriterien wie z.B. Schwierigkeit, Zeitraum, Routensetzer
 
-/F0620/ <br>Benutzer suchen anhand von "Adresse" (Sektor, Name, Halle ...)<br>
+**/F0620/** <br>Benutzer suchen anhand von "Adresse" (Sektor, Name, Halle ...)<br>
 
-/F0630/ <br>Benutzer können Boulderrouten folgen (Updates, ist weg ...)<br>
+**/F0630/** <br>Benutzer können Boulderrouten folgen (Updates, ist weg ...)<br>
 
 **4.1.7 Sonstige Funktionen**<br>
 
-/F0710/ <br>Benutzer können sich Routen mit bestimmten Kriterien wünschen
+_/F0710/ <br>Benutzer können sich Routen mit bestimmten Kriterien wünschen_ //Optional
 
-/F0720/ <br>Benutzer können Feedback geben
-
-_/F0730/ <br>Benutzer können sich Statistiken anzeigen lassen (Benutzungsfrequenz, Beliebtheit...)_ //Wunschfunktion
+_/F0710/ <br>Benutzer können sich Statistiken anzeigen lassen (Benutzungsfrequenz, Beliebtheit...)_ //Wunschfunktion
 
 **4.2 Routensetzer Funktionen**<br>
 Der Routensetzer ist ein Benutzer wie jeder andere.
@@ -84,19 +82,19 @@ Der Routensetzer ist ein Benutzer wie jeder andere.
 **4.2.1. Einstellungsfunktionen**<br>
 Routensetzer können neue Routen einstellen
 
-/F1010/ <br>mit Bilder, Videos, Multimedia
+**/F1010/** <br>mit Bilder, Videos, Multimedia
 
-/F1020/ <br>mit Kommentaren
+**/F1020/** <br>mit Kommentaren
 
-/F1030/ <br>Routenprofil
+**/F1030/** <br>Routenprofil
 
-/F1040/ <br>Der angemeldete Routensetzer kann Routen freigeben.
+**/F1040/** <br>Der angemeldete Routensetzer kann Routen freigeben.
 
 **4.3 Besitzerfunktionen**<br>
 Der Besitzer ist ein Benutzer wie jeder andere.
 
 **4.3.1 Jobfunktionen**<br>
-/F2010/<br> Besitzer können Jobangebote reinstellen
+**/F2010/** <br> Besitzer können Jobangebote reinstellen
 
 _**4.3.2 Sonderfunktionen:** //Wunschfunktionen<br>_
 
@@ -108,9 +106,9 @@ _/F2130/ <br>Besitzer können Termine einstellen_
 
 **4.3.3 geplante Routen einstellen**<br>
 
-/F2210/ <br>Besitzer können geplante Routen einstellen
+**/F2210/** <br>Besitzer können geplante Routen einstellen
 
-/F2220/ <br>Besitzer kann Routen löschen.
+**/F2220/** <br>Besitzer kann Routen löschen.
 
 **4.4 Administratorfunktionen**<br>
 Der Administrator ist für den geregelten Ablauf des Systems verantwortlich. Er kann die Eigenschaften des Systems ändern bzw. konfigurieren.
@@ -118,8 +116,8 @@ Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränk
 
 **4.4.1 Benutzerverwaltung**<br>
 
-/F3110/ <br>Der angemeldete Administrator kann die einzelnen Benutzer für einen zeitlich begrenzten Zeitraum sperren.
+**/F3110/** <br>Der angemeldete Administrator kann die einzelnen Benutzer für einen zeitlich begrenzten Zeitraum sperren.
 
-/F3120/ <br>Der angemeldete Administrator kann die gesperrten Benutzer wieder entsperren.
+**/F3120/** <br>Der angemeldete Administrator kann die gesperrten Benutzer wieder entsperren.
 
-/F3130/ <br>Der angemeldete Administrator kann die Rollen einzelner Benutzer ändern.
+**/F3130/** <br>Der angemeldete Administrator kann die Rollen einzelner Benutzer ändern.
