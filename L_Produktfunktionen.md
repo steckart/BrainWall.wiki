@@ -6,7 +6,7 @@ Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist
 \- seines gewünschten Passwortes,<br>
 \- seiner eigenen E-Mail-Adresse und<br>
 \- seiner persönlichen Daten (optional).<br>
-Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschränkung zur kostenlosen Verfügung bereit. <br>Diesen kostenlosen Benutzer Account kann man nicht kündigen.<br>
+Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschränkung zur kostenlosen Verfügung bereit. <br>Diesen kostenlosen Benutzer Account kann der Benutzer jederzeit kündigen.<br>
 **\/LF0020/** Ein Benutzer kann sich am System anmelden unter Angabe<br>
 \- seines Benutzernamens und<br>
 \- seines Passwortes.<br>
