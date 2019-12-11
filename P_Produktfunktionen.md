@@ -3,14 +3,16 @@
 **4.1 Benutzerfunktionen**
 Der Benutzer kann das System erst nutzen, wenn er registriert und angemeldet ist!
 
-/PF0010/ Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
+/PF0010/ 
+Ein beliebiger Internet Benutzer kann sich registrieren unter Angabe
 - seines gewünschten Benutzernamens,
 - seines gewünschten Passwortes,
 - seiner eigenen E-Mail-Adresse und
 - seiner persönlichen Daten (optional).
 Erst dann wird er zum Benutzer des Systems. Das System steht ihm ohne Einschränkung zur kostenlosen Verfügung bereit.
 Diesen kostenlosen Benutzer Account kann man nicht kündigen.<br>
-/PF0020/ Ein Benutzer kann sich am System anmelden unter Angabe
+/PF0020/
+Ein Benutzer kann sich am System anmelden unter Angabe
 - seines Benutzernamens und
 - seines Passwortes.
 /PF0030/ Der angemeldete Benutzer kann sich jederzeit vom System abmelden.<br>
