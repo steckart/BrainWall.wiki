@@ -18,7 +18,8 @@ Ein Benutzer kann sich am System anmelden unter Angabe
 
 /F0030/<br> Der angemeldete Benutzer kann sich jederzeit vom System abmelden.<br>
 
-/F0040/<br> Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte, so kann er unter Angabe<br>
+/F0040/<br> Falls ein Benutzer seine Kennung oder sein Passwort vergessen haben sollte,<br> 
+so kann er unter Angabe
 - seines Benutzernamens oder<br>
 - seiner E-Mail-Adresse seine vollständige Kennung anfordern,<br>
   die ihm automatisch an seine E-Mail-Adresse vom System gesendet wird.
