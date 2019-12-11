@@ -113,19 +113,13 @@ Der Besitzer ist ein Benutzer wie jeder andere.
 /F2220/ <br>Besitzer kann Routen löschen.
 
 **4.4 Administratorfunktionen**<br>
-Der Administrator ist für den geregelten Ablauf des Systems verantwortlich. Er kann die Eigenschaften des Systems ändern bzw. konfigurieren.
+Der Administrator ist für den geregelten Ablauf des Systems verantwortlich. Er kann die Eigenschaften des Systems ändern bzw. konfigurieren.
 Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränkungen ihrer Fähigkeiten im System bestrafen. Das Löschen von Benutzern ist jedoch nicht möglich.
 
-**4.4.1 Systemverwaltung**<br>
+**4.4.1 Benutzerverwaltung**<br>
 
-/F3010/ <br>Der angemeldete Administrator kann das System konfigurieren.
+/F3110/ <br>Der angemeldete Administrator kann die einzelnen Benutzer für einen zeitlich begrenzten Zeitraum sperren.
 
-/F3020/ <br>Der angemeldete Administrator kann Statistiken zur Benutzung des Systems anzeigen lassen.
- 
-**4.4.2 Benutzerverwaltung**<br>
-
-/F3110/ <br>Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer unter Angabe einer zeitlichen Begrenzung einschränken.
-
-/F3120/ <br>Der angemeldete Administrator kann die Eigenschaften einzelner Benutzer auch wieder manuell restaurieren.
+/F3120/ <br>Der angemeldete Administrator kann die gesperrten Benutzer wieder entsperren.
 
 /F3130/ <br>Der angemeldete Administrator kann die Rollen einzelner Benutzer ändern.
