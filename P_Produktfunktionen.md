@@ -131,9 +131,9 @@ Er kann Benutzer, die sich danebenbenehmen, mit zeitlich befristeten Einschränk
 **4.1.3 Persönliche Konfiguration**<br>
 Die Nutzungsumgebung eines Benutzers ist das Layout, das Design, aber auch diverse logische Einstellungen, die die individuelle Handhabung des Systems vereinfachen können.
 
-/F0210/ <br>Der angemeldete Benutzer kann sich jeder Zeit seine persönliche Konfiguration seiner Nutzungsumgebung anzeigen lassen.
+/F3210/ <br>Der angemeldete Benutzer kann sich jeder Zeit seine persönliche Konfiguration seiner Nutzungsumgebung anzeigen lassen.
 
-/F0220/ <br>Der angemeldete Benutzer kann seine persönliche Konfiguration individuell abändern.
+/F3220/ <br>Der angemeldete Benutzer kann seine persönliche Konfiguration individuell abändern.
 
 **4.1.3 Zusätzliche Information über die Benutzererkennung**<br>
 Die Registrierung ist erfolgreich, wenn der Benutzername und die E-Mail-Adresse innerhalb
@@ -144,24 +144,24 @@ Mit dem erfolgreichen Abschießen des Registrierungsvorgangs ist der neue Benutz
 am System angemeldet, zudem erhält der Benutzer automatisch via E-Mail vom System
 seine aktuelle Kennung.
 
-/F0020/<br> Anmelden: Ein bereits registrierter Benutzer kann sich über die Start- bzw. Login-
+/F3310/<br> Anmelden: Ein bereits registrierter Benutzer kann sich über die Start- bzw. Login-
 Seite des Systems schnell und bequem anmelden (Login). 
 Dazu ist seine Kennung erforderlich:
 _ sein Benutzername<br>
 _ sein Passwort<br>
 Alternativ zum Benutzernamen kann der Benutzer seine E-Mail-Adresse angeben.
 
-/F0030/ <br>Abmelden: Der angemeldete Benutzer kann sich jeder Zeit wieder vom System
+/F3320/ <br>Abmelden: Der angemeldete Benutzer kann sich jeder Zeit wieder vom System
 abmelden (Logout).
 
-/F0040/ <br>Kennung anfordern: Falls ein bereits registrierter Benutzer seine Kennung oder
+/F3330/ <br>Kennung anfordern: Falls ein bereits registrierter Benutzer seine Kennung oder
 sein Passwort vergessen haben sollte, so kann er seine korrekte Kennung über die
 Start- bzw. Login-Seite des Systems anfordern. Dem Benutzer wird unter Angabe
 _ seines Benutzernamens oder<br>
 _ seiner E-Mail-Adresse<br>
 seine vollständige Kennung automatisch via E-Mail vom System zugesendet.
 
-/F0050/ <br>Passwort ändern: Der angemeldete Benutzer kann das Passwort seiner Kennung
+/F3340/ <br>Passwort ändern: Der angemeldete Benutzer kann das Passwort seiner Kennung
 ändern. Das neue Passwort muss zweimal angegeben werden, wobei sich diese Angaben
 nicht unterscheiden dürfen. 
 Nach erfolgreicher Änderung des Passwortes erhält der
