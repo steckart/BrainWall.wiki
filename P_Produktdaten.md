@@ -33,6 +33,9 @@ o	…
 o	Trainingsinhalt / Kraftform / Technik<br>
 o	Was<br>
 o	Wo<br>
+
+
+:+1: :sparkles: :camel: :tada: :rocket: :metal: :octocat: 
 o	Woche<br>
 o	Tag<br>
 
