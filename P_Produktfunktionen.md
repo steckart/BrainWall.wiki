@@ -29,16 +29,21 @@ Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Affenindex e
 ein Begrüßungstext, eine Homepage usw. 
 Dies sind seine persönlichen Daten, die er frei gestalten kann.
 
-/F0110/ Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System anzeigen lassen.
-/F0120/ Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen Daten aktualisieren bzw. abändern.
-/F0130/ Der angemeldete Benutzer kann jede einzelne Eigenschaft seiner persönlichen Daten für die anderen Benutzer sichtbar bzw. unsichtbar machen.
+/F0110/ <br>Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System anzeigen lassen.
+
+/F0120/ <br> Der angemeldete Benutzer kann bis auf seinen Benutzernamen alle seine persönlichen Daten aktualisieren bzw. abändern.
+
+/F0130/ <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seiner persönlichen Daten für die anderen Benutzer sichtbar bzw. unsichtbar machen.
 
 **4.1.3 Persönliches Profil**
 
-/F0310/ Der angemeldete Benutzer kann sich jederzeit sein persönliches Profil vom System anzeigen lassen.
-/F0320/ Der angemeldete Benutzer kann jede einzelne Eigenschaft seines persönlichen Profils für andere Benutzer sichtbar bzw. unsichtbar machen.
-/F0330/ Der angemeldete Benutzer kann sich jederzeit einen persönlichen Trainingsplan erstellen
-/F0340/ Der angemeldete Benutzer kann jederzeit einen Routensetzer folgen
+/F0310/ <br>Der angemeldete Benutzer kann sich jederzeit sein persönliches Profil vom System anzeigen lassen.
+
+/F0320/ <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seines persönlichen Profils für andere Benutzer sichtbar bzw. unsichtbar machen.
+
+/F0330/ <br>Der angemeldete Benutzer kann sich jederzeit einen persönlichen Trainingsplan erstellen
+
+/F0340/ <br>Der angemeldete Benutzer kann jederzeit einen Routensetzer folgen
 
 **4.1.4 Bewertungsfunktionen**
 Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weiterhin ist es möglich Kletterer bzw. Boulderer zu bewerten bzw. einzuordnen.
