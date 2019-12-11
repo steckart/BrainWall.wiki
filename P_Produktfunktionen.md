@@ -48,10 +48,10 @@ Dies sind seine persönlichen Daten, die er frei gestalten kann.
 **4.1.4 Bewertungsfunktionen**<br>
 Der Benutzer hat die Möglichkeit Kletter bzw. Boulder-Routen zu bewerten. Weiterhin ist es möglich Kletterer bzw. Boulderer zu bewerten bzw. einzuordnen.
 
-/F0410/<br> Route mittels QR-Code identifizieren
-/F0420/<br> Anpassen der Bewertung
-/F0430/ <br>Anzeigen der Bewertung in verschiedenen Skalen
-/F0440/ <br>Bewerten der Nutzer
+/F0410/<br> Route mittels QR-Code identifizieren<br>
+/F0420/<br> Anpassen der Bewertung<br>
+/F0430/ <br>Anzeigen der Bewertung in verschiedenen Skalen<br>
+/F0440/ <br>Bewerten der Nutzer<br>
 
 **4.1.5 Kommunikations Funktionen**<br>
 
