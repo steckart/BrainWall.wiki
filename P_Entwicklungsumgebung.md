@@ -4,6 +4,8 @@ _Welche Software, Hardware und Orgware wird zur Entwicklung benötigt?_
 
 Es wird darauf geachtet, dass alle Entwicklungstools kostenlos (Freeware) sind.
 
+***
+
 1. Software-Plattform
 - PHP 7.4.0
 - XAMPP 7.3.5 (Portable)
@@ -28,4 +30,4 @@ Es wird darauf geachtet, dass alle Entwicklungstools kostenlos (Freeware) sind.
 ***
 
 5. Hardware
-- Ausbildungsrechner
+- Schulungsrechner
