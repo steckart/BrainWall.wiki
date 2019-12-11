@@ -54,7 +54,6 @@ o	Tag
 
 
 
-/D300/ Schwierigkeitsskalen
--	verschiedene Skalen zum Umrechnen der persönlich genutzten Skala in die benutzte Skala
+/D300/ Schwierigkeitsskalen - verschiedene Skalen zum Umrechnen der persönlich genutzten Skala in die benutzte Skala
 -	SkalaID(eindeutig)
--	Skalaname(eindeutig)
+-	Skalaname
