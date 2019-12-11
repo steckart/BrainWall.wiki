@@ -7,72 +7,32 @@ Unser Prototyp stellt eine neuartige Möglichkeit dar, den Boulderer und seine f
 ## Der Schrauber-Account (besonderen Status -> Schrauber)
 <ul>
 <li>Schrauber kann sich am System registrieren</li>
- <ul>
-<li>User-Name</li>
-<li>Vorname </li>
-<li>Nachname </li>
-<li>E-Mail</li>
-<li>Passwort</li>
-<li>Passwort bestätigen</li>
-</ul>
 <li>Schrauber kann sich mit seinem Account anmelden </li>
-<ul>
-<li>User-Name</li>
-<li>Passwort</li>
-</ul>
 <li>Schrauber kann seine Kennung durch E-Mail-Funktion anfordern </li>
 <li>Schrauber kann sich durch Logout-Funktion abmelden</li>
 <li>Kann seine persönlichen Daten einsehen, ändern und Sichtbarkeit (z.B. Vorname, E-Mail) für andere Nutzer sichtbar machen.</li>
 <li>Kann erstellte Profile anderer Nutzer (Boulderer, Schrauber, Hallenbetreiber) einsehen.</li>
 <li>Kann Nutzeroberfläche nach eigenem Bedarf konfigurieren.</li>
-<ul>
-<li>User-Image</li>
-<li>Header-Image/Header-Design</li>
-</ul>
 <li>Kann Konfiguration der eigenen Nutzeroberfläche neu erstellen, speichern, löschen, ändern und wieder verwenden.</li>
 <li>Hat eigenes Portfolio in dem Konfigurationen, Routen, Bilder, Videos, Kommentare, Nachrichten, Preview (neue Routen), Notizen verwaltet werden können.</li>
 <li>Kann anhand von Portfolio das System durchsuchen, Suchergebnisse können dem Portfolio hinzugefügt werden.</li>
 <li>Kann jeden Eintrag im Portfolio kommentieren und bewerten</li>
 <li>Kann durch Nachrichtenfunktion mit anderen Nutzern sich austauschen.</li>
-<ul>
-<li>Hat Melde-funktion für anstößige Inhalte.</li>
-</ul>
-</ul>
 
 ## Der Boulderer-Account (Status -> Boulderer)
 <ul>
 <li>kann sich am System registrieren.</li>
-<ul>
-<li>User-Name</li>
-<li>Vorname </li>
-<li>Nachname </li>
-<li>E-Mail</li>
-<li>Passwort</li>
-<li>Passwort bestätigen</li>
-</ul>
 <li>kann sich mit seinem Account anmelden.</li>
-<ul>
-<li>User-Name</li>
-<li>Passwort</li>
-</ul>
 <li>kann seine Kennung durch E-Mail-Funktion anfordern.</li>
 <li>kann sich durch Logout-Funktion abmelden.</li>
 <li>Kann seine persönlichen Daten einsehen, ändern und Sichtbarkeit (z.B. Vorname, E-Mail) für andere Nutzer sichtbar machen.</li>
 <li>Kann erstellte Profile anderer Nutzer (Boulderer, Schrauber, Hallenbetreiber) einsehen.</li>
 <li>Kann Nutzeroberfläche nach eigenem Bedarf konfigurieren.</li>
-<ul>
-<li>User-Image</li>
-<li>Header-Image/Header-Design</li>
-</ul>
 <li>Kann Konfiguration der eigenen Nutzeroberfläche neu erstellen, speichern, löschen, ändern und wieder verwenden.</li>
 <li>Hat eigenes Portfolio in dem Konfigurationen, bewertet Routen, Bilder, Videos, Kommentare, Nachrichten, Notizen verwaltet werden können.</li>
 <li>Kann anhand von Portfolio das System durchsuchen, Suchergebnisse können dem Portfolio hinzugefügt werden.</li>
 <li>Kann jeden Eintrag im Portfolio kommentieren und bewerten.</li>
 <li>Kann sich mit anderen Nutzern durch Nachrichtenfunktion austauschen.</li>
-<ul>
-<li>Hat Melde-funktion für anstößige Inhalte.</li>
-</ul>
-
 ## Der Admin-Account (besonderen Status -> Administrator)
 <li>Administrator konfiguriert die Betriebsparameter des Systems.</li>
 <li>Administrator ist für die Pflege und Sicherung der Datenbank zuständig.</li>
@@ -81,28 +41,12 @@ Unser Prototyp stellt eine neuartige Möglichkeit dar, den Boulderer und seine f
 
 Der Hallenbetreiber-Account (besonderen Status -> Hallenbetreiber)
 <li>Hallenbetreiber kann sich am System registrieren</li>
-<ul>
-<li>Hallen-Name</li>
-<li>Vorname </li>
-<li>Nachname </li>
-<li>E-Mail</li>
-<li>Passwort</li>
-<li>Passwort bestätigen</li>
-</ul>
 <li>kann sich mit seinem Account anmelden </li>
-<ul>
-<li>Hallen-Name</li>
-<li>Passwort</li>
-</ul>
 <li>kann seine Kennung durch E-Mail-Funktion anfordern.</li>
 <li>kann sich durch Logout-Funktion abmelden.</li>
 <li>Kann seine persönlichen Daten einsehen, ändern und Sichtbarkeit (z.B. Vorname, E-Mail) für andere Nutzer sichtbar machen.</li>
 <li>Kann erstellte Profile anderer Nutzer (Boulderer, Schrauber, Hallenbetreiber) einsehen.</li>
 <li>Kann Nutzeroberfläche nach eigenem Bedarf konfigurieren.</li>
-<ul>
-<li>User-Image</li>
-<li>Header-Image/Header-Design</li>
-</ul>
 <li>Kann Konfiguration der eigenen Nutzeroberfläche neu erstellen, speichern, löschen, ändern und wieder verwenden.</li>
 Hat eigenes Portfolio in dem Konfigurationen, Halle, Routen, Bilder, Videos, Kommentare, Nachrichten, Preview (neue Routen), Notizen verwaltet werden können.</li>
 <li>Kann anhand von Portfolio das System durchsuchen, Suchergebnisse können dem Portfolio hinzugefügt werden.</li>
