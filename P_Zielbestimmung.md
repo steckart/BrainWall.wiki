@@ -109,6 +109,7 @@ Hat eigenes Portfolio in dem Konfigurationen, Halle, Routen, Bilder, Videos, Kom
 <li>Kann jeden Eintrag im Portfolio kommentieren und bewerten.</li>
 <li>Kann durch sich durch Nachrichtenfunktion mit anderen Nutzern austauschen.</li>
 </ul>
+
 # 1.2 Wunschkriterien
 <ul>
 <li>Die Benutzer können die Einträge im Portfolio untereinander austauschen.</li>
@@ -116,6 +117,7 @@ Hat eigenes Portfolio in dem Konfigurationen, Halle, Routen, Bilder, Videos, Kom
 <li>Zu jeder Route liegen Bewertungen der Schrauber vor.</li>
 <li>Einfache Integration von Werbebannern, einstellbar durch Administrator.</li>
 </ul>
+
 # 1.3 Abgrenzungskriterien
 <ul>
 <li>Keine Live Chat-Funktion.</li>
