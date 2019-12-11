@@ -16,5 +16,8 @@ Kletterer, Boulderer
 * das kann sowohl gesichert (am Seil), als auch ohne Sicherung erfolgen
 * Klettern bis zu 4m ungesichert nennt man allgemein Bouldern
 ***
-
+Route, Kletterroute, Boulder
+* ein Weg zum Klettern
+* die künstliche Form besteht aus vordefinierten Griffen und Tritten an einer künstlichen Wand
+***
   
