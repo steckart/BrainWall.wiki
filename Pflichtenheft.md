@@ -8,6 +8,6 @@
 6. [Produktleistungen](P_Produktleistungen)
 7. [Benutzungsoberfläche](P_Benutzungsoberfläche)
 8. [Qualitätszielbestimmungen](P_Qualitätszielbestimmungen)
-9. [Globale Testszenarien und Testfälle](P_Globale Testszenarien und Testfälle)
+9. [Globale Testszenarien und Testfälle](P_Globale_Testszenarien_und_Testfälle)
 10. [Entwicklungsumgebung](P_Entwicklungsumgebung)
 
