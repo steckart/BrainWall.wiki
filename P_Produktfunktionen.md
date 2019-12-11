@@ -41,7 +41,8 @@ Dies sind seine persönlichen Daten, die er frei gestalten kann.<br>
 
 /F0320/ <br>Der angemeldete Benutzer kann jede einzelne Eigenschaft seines persönlichen Profils für andere Benutzer sichtbar bzw. unsichtbar machen.
 
-[Optional/Wunschfunktion: /F0330/ <br>Der angemeldete Benutzer kann sich jederzeit einen persönlichen Trainingsplan erstellen]
+_/F0330/ <br>Der angemeldete Benutzer kann sich jederzeit einen persönlichen Trainingsplan erstellen_
+//Wunschfunktion
 
 /F0340/ <br>Der angemeldete Benutzer kann jederzeit einen Routensetzer folgen
 
