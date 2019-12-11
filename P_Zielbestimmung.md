@@ -4,7 +4,6 @@
 # 1.1 Musskriterien
 
 ## Der Schrauber-Account (besonderen Status -> Schrauber)
-//warum ist er so störrisch
 <ul>
 <li>Schrauber kann sich am System registrieren</li>
  <ul>
