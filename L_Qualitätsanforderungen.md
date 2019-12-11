@@ -5,3 +5,4 @@
 4. Wartbar
 5. Modularer Aufbau
 6. Funktionalität durch Tests nachgewiesen
+7. DSGVO
