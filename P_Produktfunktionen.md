@@ -24,8 +24,8 @@ Ein Benutzer kann sich am System anmelden unter Angabe
   die ihm automatisch an seine E-Mail-Adresse vom System gesendet wird.
 
 **4.1.2 Persönliche Daten**<br>
-Ein Benutzer verfügt über Informationen, wie seine Adresse, seine Affenindex ein Foto, <br>
-ein Begrüßungstext, eine Homepage usw. <br>
+Ein Benutzer verfügt über Informationen, wie seine Adresse,<br> 
+seinen Affenindex, ein Foto, ein Begrüßungstext, eine Homepage usw. <br>
 Dies sind seine persönlichen Daten, die er frei gestalten kann.<br>
 
 /F0110/ <br>Der angemeldete Benutzer kann sich jederzeit seine persönlichen Daten vom System <br>anzeigen lassen.
