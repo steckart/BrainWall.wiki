@@ -3,7 +3,7 @@ Was speichert das Produkt (langfristig) aus Benutzersicht?
 Jeder Punkt /D???/ stellt im Prinzip einen Datensatz dar.
 
 /D100/ Benutzerdaten: Alle Informationen zu einem Benutzer:
-<p style="color:blue">
+
 -	BenutzerID (eindeutig)
 -	Benutzername (eindeutig)
 -	Passwort (verschlüsselt)
@@ -13,7 +13,7 @@ Jeder Punkt /D???/ stellt im Prinzip einen Datensatz dar.
 -	Bewertung durch andere Nutzer <br>
 o	…
 -	Rolle (Administrator, Besitzer, Routensetzer, Boulderer)
-</p>
+
 
 /D110/ Persönliche Daten - alle persönlichen Daten (optional) eines Benutzers:
 -	Titel
