@@ -16,4 +16,4 @@ Es wird darauf geachtet, dass alle Entwicklungstools kostenlos (Freeware) sind.
 - Mozilla Firefox 71.0
 
 4. Hardware
-- Ausbiludungsrechner
+- Ausbildungsrechner
