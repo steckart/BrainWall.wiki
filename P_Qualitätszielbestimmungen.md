@@ -1,12 +1,63 @@
 # Qualitätszielbestimmungen
 
-_Auf welche Qualit¨atsanforderungen (Zuverl¨assigkeit, Robustheit, Benutzungsfreundlichkeit, Effizienz, ...) wird besonderen Wert gelegt?_
+_Auf welche Qualitätsanforderungen (Zuverlässigkeit, Robustheit, Benutzungsfreundlichkeit, Effizienz, ...) wird besonderen Wert gelegt?_
 
-                           sehr wichtig    wichtig      weniger wichtig       unwichtig
-Robustheit                      X
-Zuverlässigkeit                 X
-Korrektheit                     X
-Benutzungsfreundlichkeit                      X
-Effizienz                                     X
-Portierbarkeit                                                 X
-Kompatibilität                                                 X
+<table>
+<tr>
+<th></th>
+<th>sehr wichtig</th>
+<th>wichtig</th>
+<th>weniger wichtig</th>
+<th>unwichtig</th>
+</tr>
+<tr>
+<td>Robustheit</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<tr>
+<tr>
+<td>Zuverlässigkeit</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<tr>
+<tr>
+<td>Korrektheit</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<tr>
+<tr>
+<td>Benutzungsfreundlichkeit</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<tr>
+<tr>
+<td>Effizienz</td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<tr>
+<tr>
+<td>Portierbarkeit</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<tr>
+<tr>
+<td>Kompatibilität</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<tr>
+</table>                                            
+
