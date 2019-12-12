@@ -17,3 +17,4 @@
 * [ERD_Scale](ERD_Scale)
 * [ERD_UserLocation](ERD_UserLocation)
 * [ERD_Follow](ERD_Follow)
+* [ERD_ScaleRating](ERD_ScaleRating)
