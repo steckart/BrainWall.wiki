@@ -1,4 +1,4 @@
-** Like Attributes**
+## Like Attributes
 <pre>
 likeid INT(11) AUTO_INCREMENT, 
 route INT (11),
