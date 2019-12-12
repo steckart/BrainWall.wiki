@@ -20,6 +20,6 @@ ___userrate int(11) NOT NULL___
 
 FOREIGN KEY (user) REFERENCES user(userid)
 FOREIGN KEY (location) REFERENCES location(locationid)
-FOREIGN KEY (rate) REFERENCES rate(rateid)
+FOREIGN KEY (rate) REFERENCES rate(ratingid)
 
 </pre>
