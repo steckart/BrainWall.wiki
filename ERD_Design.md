@@ -1,6 +1,6 @@
-<pre>
-**Personal Design configuration Attributes**
 
+**Personal Design configuration Attributes**
+<pre>
 designID  INT AUTO_INCREMENT,
 illustration shows VARCHAR (60),
 presentation colors VARCHAR (60),
