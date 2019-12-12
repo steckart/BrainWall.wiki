@@ -28,8 +28,8 @@ o	…
 /D120/ Persönliches Profil - das persönliche Profil eines Benutzers:
 -	Körpergröße
 -	Affenindex
--	Klettergrad
-_-	Trainingsplan//optional<br>_
+-	Klettergrad<br>
+-	_Trainingsplan//optional<br>_
 _o	Trainingsinhalt / Kraftform / Technik<br>_
 _o	Was<br>_
 _o	Wo<br>_
