@@ -13,9 +13,9 @@ user int(11) NOT NULL
 location int(11) NOT NULL
 
 //Optional
-_skale int(11) NOT NULL_
-_setterrate int(11) NOT NULL_
-_userrate int(11) NOT NULL_
+___skale int(11) NOT NULL___
+___setterrate int(11) NOT NULL___
+___userrate int(11) NOT NULL___
 
 FOREIGN KEY (user) REFERENCES user(userid)
 FOREIGN KEY (location) REFERENCES location(locationid)
