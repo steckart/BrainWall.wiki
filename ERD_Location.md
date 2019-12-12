@@ -1,5 +1,8 @@
-id int(11) AUTO_INCREMENT PRIMARY KEY<br>
-City varchar(100) <br>
-zip char(5)<br>
-addr varchar(100)<br>
-name varchar(100)<br>
+## Location Attributes
+<pre>
+locationid int(11) AUTO_INCREMENT PRIMARY KEY
+city varchar(100)
+zip char(5)
+addr varchar(100)
+name varchar(100)
+</pre>
