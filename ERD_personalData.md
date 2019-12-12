@@ -1,6 +1,6 @@
 **Personal Data Attributes**
 <pre>
-pesonalid INT(11) Auto_INCREMENT,
+personalid INT(11) Auto_INCREMENT,
 first_name VARCHAR (100) NOT NULL,    
 last_name VARCHAR (100) NOT NULL, 
 street VARCHAR (100) NOT NULL,
