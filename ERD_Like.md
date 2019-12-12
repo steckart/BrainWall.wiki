@@ -1,6 +1,6 @@
 ** Like Attributes**
 <pre>
-likeid INT(11), 
+likeid INT(11) AUTO_INCREMENT, 
 route INT (11),
 vote VARCHAR (20), 
 user INT (11),
