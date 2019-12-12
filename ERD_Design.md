@@ -1,5 +1,6 @@
 **Personal Design configuration Attributes**
 <pre>
-illustration shows ()
-presentation colors ()
+designID 
+illustration shows VARCHAR (60),
+presentation colors VARCHAR (60),
 </pre>
