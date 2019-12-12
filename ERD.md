@@ -15,4 +15,5 @@
 * [ERD_Job](ERD_Job)
 * [ERD_Rating](ERD_Rating)
 * [ERD_Scale](ERD_Scale)
-* [ERD_UserLocation](UserLocation)
+* [ERD_UserLocation](ERD_UserLocation)
+* [ERD_Follow](ERD_Follow)
