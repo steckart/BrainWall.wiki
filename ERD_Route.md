@@ -3,8 +3,6 @@
 <pre>
 routeid int(11) AUTO_INCREMENT PRIMARY KEY
 name varchar(60) NOT NULL
-city varchar(255) NOT NULL
-zip char(5) NOT NULL
 type varchar(60) NOT NULL
 
 create_date timestamp DEFAULT CURRENT_TIMESTAMP
