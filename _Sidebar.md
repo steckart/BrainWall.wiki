@@ -3,4 +3,5 @@
 [Pflichtenheft](Pflichtenheft) <br>
 [Lines of Code](https://github.com/steckart/BrainWall/wiki/Lines-Of-Code)<br>
 [ERD](ERD)
+[GUI](GUI)
 
