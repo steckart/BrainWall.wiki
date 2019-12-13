@@ -1,12 +1,12 @@
 # GUI
-***
+
 [Startseite](Startseite)
 ***
 [User-Profil](User-Profil)
 ***
 [Routen-Profil](Routen-Profil)
 ***
-(Login)[Login]
+[Login](Login)
 ***
 [Registrierung](Registrierung)
 ***
