@@ -1,6 +1,6 @@
 # GUI
-
-(Startseite)[Startseite]
+***
+[Startseite](Startseite)
 ***
 (User-Profil)[User-Profil]
 ***
