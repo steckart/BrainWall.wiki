@@ -1,12 +1,11 @@
 **Personal Data Attributes**
 <pre>
-personalid INT(11) AUTO_INCREMENT,
+personalid INT(11) AUTO_INCREMENT PRIMARY KEY,
 first_name VARCHAR (100) NOT NULL,    
 last_name VARCHAR (100) NOT NULL, 
 street VARCHAR (100) NOT NULL,
 zip CHAR(5) NOT NULL,
 location VARCHAR(168) NOT NULL,
 birth_date DATE DEFAULT '1900-01-01',
-phone VARCHAR(20),
-PRIMARY KEY(USERID)
+phone VARCHAR(20)
 </pre>
